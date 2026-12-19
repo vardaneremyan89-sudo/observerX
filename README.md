@@ -132,3 +132,8 @@ docker compose down -v         # stop and delete the downloaded model volume
 This is an **uncensored research model** with reduced safety guardrails. Its
 output can be inaccurate, biased, or offensive. Use it responsibly and in
 accordance with the model's Apache-2.0 license and applicable law.
+
+
+
+##CREATOR
+Vardan Eremyan     https://github.com/vardaneremyan89-sudo
